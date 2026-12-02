@@ -267,6 +267,23 @@ export const bookmarks: Category[] = [
       },
     ],
   },
+    {
+    category: "音乐创作",
+    icon: "🎵",
+    items: [
+      {
+        name: "BandLab",
+        url: "https://www.bandlab.com/",
+        desc: "免费在线音乐工作站，浏览器和手机均可编曲录音，支持多人云端协作与无限项目存储",
+      },
+      {
+        name: "LMMS",
+        url: "https://lmms.io/",
+        desc: "开源跨平台编曲软件，内置合成器与采样器，支持 VST 插件，FL Studio 的免费替代",
+        opensource: true,
+      },
+    ],
+  },
   {
     category: "设计",
     icon: "✏️",
