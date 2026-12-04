@@ -282,6 +282,12 @@ export const bookmarks: Category[] = [
         desc: "开源跨平台编曲软件，内置合成器与采样器，支持 VST 插件，FL Studio 的免费替代",
         opensource: true,
       },
+      {
+        name: "StemDeck",
+        url: "https://stemdeck.app/",
+        desc: "本地运行的开源 AI 音频分轨工具，基于 Demucs，拆分人声/鼓/贝斯/吉他/钢琴，无需账号、不上传文件",
+        opensource: true,
+      },
     ],
   },
   {
