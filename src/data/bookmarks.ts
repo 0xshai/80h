@@ -315,6 +315,24 @@ export const bookmarks: Category[] = [
     ],
   },
   {
+    category: "游戏开发",
+    icon: "🎮",
+    items: [
+      {
+        name: "Godot",
+        url: "https://godotengine.org/",
+        desc: "开源跨平台游戏引擎，支持 2D/3D，轻量易上手，MIT 协议",
+        opensource: true,
+      },
+      {
+        name: "Open Source Games",
+        url: "https://github.com/bobeff/open-source-games",
+        desc: "开源游戏精选清单，含 OpenTTD、OpenRCT2 等经典游戏的开源复刻，按类型分类",
+        opensource: true,
+      },
+    ],
+  },
+  {
     category: "系统工具",
     icon: "⚙️",
     items: [
