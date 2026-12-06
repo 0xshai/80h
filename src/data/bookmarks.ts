@@ -23,11 +23,6 @@ export const bookmarks: Category[] = [
         opensource: true,
       },
       {
-        name: "Regex101",
-        url: "https://regex101.com",
-        desc: "正则表达式在线调试，实时高亮匹配，支持多语言引擎",
-      },
-      {
         name: "MarkItDown",
         url: "https://github.com/microsoft/markitdown",
         desc: "微软出品，将 PDF、Word、PPT、图片、音频等批量转换为 Markdown",
