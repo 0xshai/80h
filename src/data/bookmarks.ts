@@ -178,6 +178,12 @@ export const bookmarks: Category[] = [
        desc: "开源陀螺仪防抖工具，为动作相机视频提供云台级稳定处理",
        opensource: true,
       },
+      {
+        name: "Concat",
+        url: "https://github.com/jub0t/Concat",
+        desc: "开源免费的 CapCut 替代品,无水印无账号,本地离线运行,支持多轨剪辑与本地自动字幕",
+        opensource: true,
+      },
     ],
   },
   {
