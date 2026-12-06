@@ -263,6 +263,23 @@ export const bookmarks: Category[] = [
     ],
   },
     {
+    category: "摄影工具",
+    icon: "📷",
+    items: [
+      {
+        name: "DOF Simulator",
+        url: "https://dofsimulator.net/en/",
+        desc: "景深与背景虚化模拟器,支持多种相机镜头组合与散景效果预览",
+      },
+      {
+        name: "Depth of Field Simulator",
+        url: "https://jherr.github.io/depth-of-field/",
+        desc: "开源景深模拟器,可视化调整光圈焦距与距离",
+        opensource: true,
+      },
+    ],
+  },
+    {
     category: "音乐创作",
     icon: "🎵",
     items: [
