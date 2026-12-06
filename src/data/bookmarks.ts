@@ -23,18 +23,6 @@ export const bookmarks: Category[] = [
         opensource: true,
       },
       {
-        name: "WezTerm",
-        url: "https://wezfurlong.org/wezterm",
-        desc: "高性能跨平台终端模拟器",
-        opensource: true,
-      },
-      {
-        name: "Lazygit",
-        url: "https://github.com/jesseduffield/lazygit",
-        desc: "终端里的 Git 可视化工具",
-        opensource: true,
-      },
-      {
         name: "Regex101",
         url: "https://regex101.com",
         desc: "正则表达式在线调试，实时高亮匹配，支持多语言引擎",
@@ -257,6 +245,12 @@ export const bookmarks: Category[] = [
         name: "PicView",
         url: "https://picview.org",
         desc: "快速、轻量的开源看图工具，支持 RAW、AVIF、HEIC 等格式，可直接删除元数据",
+        opensource: true,
+      },
+      {
+        name: "JarkViewer",
+        url: "https://github.com/jark006/JarkViewer",
+        desc: "轻量快速的 Windows 看图工具,支持 HEIC/AVIF/JXL/RAW 与实况照片,单文件免安装",
         opensource: true,
       },
       {
