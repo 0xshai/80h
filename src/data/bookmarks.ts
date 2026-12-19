@@ -829,6 +829,12 @@ export const bookmarks: Category[] = [
         url: "https://github.com/sherlock-project/sherlock",
         desc: "开源 OSINT 用户名查询工具，可在 400+ 网站检查某用户名是否存在账号，命令行运行",
       },
+      {
+        name: 'uBlock Origin',
+        url: 'https://github.com/gorhill/uBlock',
+        desc: '开源广告与追踪器拦截扩展,资源占用低,支持自定义过滤规则,Firefox 系浏览器可完整使用,Chrome 请用 Lite 版',
+        opensource: true,
+      },
     ],
   },
   {
