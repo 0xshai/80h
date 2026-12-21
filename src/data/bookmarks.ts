@@ -107,9 +107,9 @@ export const bookmarks: Category[] = [
     icon: "⬇️",
     items: [
       {
-        name: "MotrixNext",
-        url: "https://motrix-next.pages.dev/#",
-        desc: "全能下载管理器",
+        name: "Rayburst",
+        url: "https://rayburst.pages.dev",
+        desc: "原 Motrix Next,基于 Tauri 2 的开源下载管理器,支持 HTTP/BT/磁力/ED2K/HLS",
         opensource: true,
       },
       {
