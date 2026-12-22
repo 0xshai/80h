@@ -272,6 +272,11 @@ export const bookmarks: Category[] = [
     icon: "📷",
     items: [
       {
+        name: "Blackmagic Camera",
+        url: "https://www.blackmagicdesign.com/products/blackmagiccamera",
+        desc: "Blackmagic 出品的免费手机专业摄像 App, 支持手动曝光与高码率录制",
+      },
+      {
         name: "DOF Simulator",
         url: "https://dofsimulator.net/en/",
         desc: "景深与背景虚化模拟器,支持多种相机镜头组合与散景效果预览",
