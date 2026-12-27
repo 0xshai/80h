@@ -991,6 +991,7 @@ export const bookmarks: Category[] = [
         desc: "自动记录应用与网页使用时间，数据完全本地，开源无云",
         opensource: true,
       },
+      { name: "Hypermouse", url: "https://github.com/Dazfasta/hypermouse", desc: "开源鼠标按键映射工具,支持按程序切换配置,宏和连发", opensource: true },
     ],
   },
   {
@@ -1033,6 +1034,7 @@ export const bookmarks: Category[] = [
         desc: "本地运行的开源换脸与人脸增强工具,支持图片、视频和实时摄像头",
         opensource: true,
       },
+      { name: "LocModel", url: "https://locmodel.com", desc: "本地大模型一键部署工具,支持对话,画图和视频生成" },
     ],
   },
   {
