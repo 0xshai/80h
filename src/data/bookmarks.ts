@@ -1035,6 +1035,7 @@ export const bookmarks: Category[] = [
         opensource: true,
       },
       { name: "LocModel", url: "https://locmodel.com", desc: "本地大模型一键部署工具,支持对话,画图和视频生成" },
+      { name: "HF-Mirror", url: "https://hf-mirror.com", desc: "Hugging Face 国内镜像站,用于加速下载模型和数据集" },
     ],
   },
   {
