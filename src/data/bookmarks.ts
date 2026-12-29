@@ -294,6 +294,7 @@ export const bookmarks: Category[] = [
     category: "音乐创作",
     icon: "🎵",
     items: [
+      { name: "Ultimate Music Studio", url: "https://github.com/timoncool/YuE2-Studio", desc: "开源 AI 音乐生成工具,支持多种模型,需独立显卡或 Apple 芯片", opensource: true },
       {
         name: "BandLab",
         url: "https://www.bandlab.com/",
