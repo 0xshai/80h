@@ -997,9 +997,9 @@ export const bookmarks: Category[] = [
     category: 'AI 视频',
     icon: '🎬',
     items: [
-      { name: 'Hypit', url: 'https://github.com/hypit-ai/hypit', desc: '让 AI 编程助手复刻并批量生成短视频, 模型调用另计费' },
+      { name: 'Hypit', url: 'https://github.com/hypit-ai/hypit', desc: '让AI编程助手复刻并批量生成短视频,模型调用另计费' },
     ],
-  },
+   },
   {
     category: "本地 AI",
     icon: "🤖",
