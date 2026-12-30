@@ -4,7 +4,7 @@ import {
   Code2, Globe, Image, Download, Video, Play, Pencil, Settings,
   Languages, RefreshCw, Keyboard, Mail, Lock, KeyRound, FileText,
   NotebookPen, Cloud, Zap, BookOpen, Cpu, Brain, BarChart2, Shield,
-  Server, Network, Monitor, ShoppingBag, Timer, VenetianMask, LifeBuoy, Music, Gamepad2, Camera, Clapperboard, Box
+  Server, Network, Monitor, ShoppingBag, Timer, VenetianMask, LifeBuoy, Music, Gamepad2, Camera, Clapperboard, Box, Link
 } from 'lucide-astro';
 
 const { category } = Astro.props;
@@ -27,6 +27,7 @@ const iconMap: Record<string, any> = {
   '系统工具': Settings,
   '数据恢复': LifeBuoy,
   '自托管': Server,
+  '免费域名': Link,
   '网站工具': Monitor,
   '网络工具': Network,
   '翻译工具': Languages,
@@ -65,6 +66,7 @@ const colorMap: Record<string, string> = {
   '系统工具': '#64748b',
   '数据恢复': '#f43f5e',
   '自托管': '#0f766e',
+  '免费域名': '#22c55e',
   '网络工具': '#0ea5e9',
   '网站工具': '#10b981',
   '翻译工具': '#06b6d4',
