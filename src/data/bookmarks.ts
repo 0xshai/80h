@@ -291,6 +291,14 @@ export const bookmarks: Category[] = [
     ],
   },
     {
+    category: '三维创作',
+    icon: '🧊',
+    items: [
+      { name: 'Blender', url: 'https://www.blender.org', desc: '全能三维软件,支持建模,动画,渲染和剪辑', opensource: true },
+      { name: 'Material Maker', url: 'https://www.materialmaker.org', desc: '节点式程序化材质制作工具', opensource: true },
+    ],
+  },
+    {
     category: "音乐创作",
     icon: "🎵",
     items: [
