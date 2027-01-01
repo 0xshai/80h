@@ -47,6 +47,7 @@ export const bookmarks: Category[] = [
       { name: 'FaceFusion', url: 'https://github.com/facefusion/facefusion', desc: '本地运行的开源换脸与人脸增强工具,支持图片、视频和实时摄像头', opensource: true },
       { name: 'LocModel', url: 'https://locmodel.com', desc: '本地大模型一键部署工具,支持对话,画图和视频生成' },
       { name: 'HF-Mirror', url: 'https://hf-mirror.com', desc: 'Hugging Face 国内镜像站,用于加速下载模型和数据集' },
+      { name: 'llmfit', url: 'https://github.com/AlexsJones/llmfit', desc: '检测本机硬件,推荐能跑得动的本地大模型', opensource: true },
     ],
   },
   {
@@ -354,6 +355,7 @@ export const bookmarks: Category[] = [
     items: [
       { name: 'Bitwarden', url: 'https://bitwarden.com', desc: '最好的开源密码管理器，可自托管', opensource: true },
       { name: 'AliasVault', url: 'https://www.aliasvault.net/', desc: '开源端到端加密密码管理器，内置邮箱别名生成器和邮件服务器，支持自托管', opensource: true },
+      { name: 'KeePassXC', url: 'https://github.com/keepassxreboot/keepassxc', desc: '本地离线的开源密码管理器,数据库自己保管', opensource: true },
     ],
   },
   {
