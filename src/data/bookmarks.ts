@@ -159,12 +159,14 @@ export const bookmarks: Category[] = [
     category: '视频处理',
     icon: '🎬',
     items: [
+      { name: 'FFmpeg', url: 'https://ffmpeg.org/', desc: '强大的开源多媒体处理框架，支持音视频转码、剪切、合并、压缩、抽帧、录制及流媒体处理', opensource: true },
       { name: 'LosslessCut', url: 'https://github.com/mifi/lossless-cut', desc: '无损视频剪切工具，不重新编码', opensource: true },
       { name: 'OBS Studio', url: 'https://obsproject.com', desc: '专业录屏与直播推流工具，跨平台开源', opensource: true },
       { name: 'HandBrake', url: 'https://handbrake.fr', desc: '开源视频转码压制工具，支持 AV1/H.265/H.264，跨平台免费', opensource: true },
       { name: 'MediaInfo', url: 'https://mediaarea.net/en/MediaInfo', desc: '视频与音频文件技术参数查看工具，编码、码率、色彩空间等信息一览无余', opensource: true },
       { name: 'Gyroflow', url: 'https://gyroflow.xyz', desc: '开源陀螺仪防抖工具，为动作相机视频提供云台级稳定处理', opensource: true },
       { name: 'Concat', url: 'https://github.com/jub0t/Concat', desc: '开源免费的 CapCut 替代品,无水印无账号,本地离线运行,支持多轨剪辑与本地自动字幕', opensource: true },
+      { name: 'Remotion', url: 'https://www.remotion.dev/', desc: '基于 React 的程序化视频制作框架，支持代码控制动画、字幕、转场及批量自动渲染视频', opensource: false },
     ],
   },
   {
@@ -214,7 +216,6 @@ export const bookmarks: Category[] = [
     items: [
       { name: 'Notesnook', url: 'https://notesnook.com', desc: '端对端加密笔记，注重隐私', opensource: true },
       { name: 'Tolaria', url: 'https://tolaria.md/', desc: '本地优先的卡片式笔记工具', opensource: true },
-      { name: 'Obsidian', url: 'https://obsidian.md', desc: '本地优先的知识库与笔记工具，支持 Markdown' },
       { name: 'SoloMD', url: 'https://solomd.app', desc: '开源轻量 Markdown 编辑器，本地优先零遥测，内置 MCP 服务器可直接对接 Claude/Cursor，支持 PDF/DOCX/EPUB 导出', opensource: true },
       { name: 'Standard Notes', url: 'https://app.standardnotes.com', desc: '端到端加密笔记应用，代码开源并经独立安全审计，2024年被Proton收购', opensource: true },
     ],
