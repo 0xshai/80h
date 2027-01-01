@@ -56,6 +56,8 @@ export const bookmarks: Category[] = [
     items: [
       { name: 'Godot', url: 'https://godotengine.org/', desc: '开源跨平台游戏引擎，支持 2D/3D，轻量易上手，MIT 协议', opensource: true },
       { name: 'Open Source Games', url: 'https://github.com/bobeff/open-source-games', desc: '开源游戏精选清单，含 OpenTTD、OpenRCT2 等经典游戏的开源复刻，按类型分类', opensource: true },
+      { name: 'OhMyGame', url: 'https://github.com/WhiteTowerAI/ohmygame', desc: '用 AI 做游戏的开源桌面工作室,需自备 API Key', opensource: true },
+      { name: 'OpenGame', url: 'https://github.com/nexu-io/opengame', desc: '用编程代理改造和发布小游戏的开源工作室', opensource: true },
     ],
   },
   {
