@@ -34,6 +34,7 @@ export const bookmarks: Category[] = [
       { name: 'GitHub Models', url: 'https://github.com/marketplace/models', desc: '在 GitHub 内直接免费试用各家主流 AI 模型，无需额外注册', opensource: false },
       { name: 'Karpathy Claude Code Guidelines', url: 'https://github.com/multica-ai/andrej-karpathy-skills', desc: '单文件 CLAUDE.md 配置，源自 Karpathy 对 LLM 编程通病的总结，约束 AI 减少过度工程化与越界改动', opensource: true },
       { name: 'text-to-lottie', url: 'https://github.com/diffusionstudio/lottie', desc: '开源 skill，配合 Claude Code / Codex 等 AI agent 用自然语言生成生产可用的 Lottie 动画 JSON，内置播放器实时预览编辑', opensource: true },
+      { name: 'Earshot', url: 'https://github.com/Leonxlnx/earshot', desc: '面向 AI Coding Agent 的开源音效生成与分析工具，支持自然语言生成音效、音频识别、视频声音分析及 MCP 集成', opensource: true },
     ],
   },
   {
