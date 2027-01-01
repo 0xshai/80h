@@ -170,6 +170,10 @@ export const bookmarks: Category[] = [
     icon: '🎬',
     items: [
       { name: 'Hypit', url: 'https://github.com/hypit-ai/hypit', desc: '让AI编程助手复刻并批量生成短视频,模型调用另计费' },
+      { name: 'AI 短剧提示词模板库', url: 'https://github.com/someonerow-oss/ai-short-drama-prompts', desc: '短剧分镜结构,镜头语言与角色一致性模板', opensource: true },
+      { name: 'Fenjing Storyboard', url: 'https://github.com/jahidashok714-svg/fenjing-storyboard', desc: '剧本转分镜表,导出即梦,可灵等提示词', opensource: true },
+      { name: 'Image Prompts', url: 'https://github.com/LingyiChen-AI/image-prompts', desc: '图片与视频提示词工具箱,含角色和分镜生成' },
+      { name: 'Video Skills Collection', url: 'https://github.com/YGtemple/video-skills-collection', desc: '视频与短剧创作技能索引' },
     ],
   },
   {
