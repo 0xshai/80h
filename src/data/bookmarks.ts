@@ -197,6 +197,14 @@ export const bookmarks: Category[] = [
     ],
   },
   {
+    category: '素材资源',
+    icon: '🖼️',
+    items: [
+      { name: 'Pexels', url: 'https://www.pexels.com/', desc: '免费可商用的高清图片和视频素材站' },
+      { name: 'Pixabay', url: 'https://pixabay.com/', desc: '免费可商用的图片, 视频, 音乐和音效素材站' },
+    ],
+  },
+  {
     category: '音乐创作',
     icon: '🎵',
     items: [
