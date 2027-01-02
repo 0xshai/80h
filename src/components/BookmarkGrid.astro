@@ -4,7 +4,7 @@ import {
   Code2, Globe, Image, Download, Video, Play, Pencil, Settings,
   Languages, RefreshCw, Keyboard, Mail, Lock, KeyRound, FileText,
   NotebookPen, Cloud, Zap, BookOpen, Cpu, Brain, BarChart2, Shield,
-  Server, Network, Monitor, ShoppingBag, Timer, VenetianMask, LifeBuoy, Music, Gamepad2, Camera, Clapperboard, Box, Link
+  Server, Network, Monitor, ShoppingBag, Timer, VenetianMask, LifeBuoy, Music, Gamepad2, Camera, Clapperboard, Box, Link, Images
 } from 'lucide-astro';
 
 const { category } = Astro.props;
@@ -21,6 +21,7 @@ const iconMap: Record<string, any> = {
   '视频播放': Play,
   '摄影工具': Camera,
   '三维创作': Box,
+  '素材资源': Images,
   '音乐创作': Music,
   '设计': Pencil,
   '游戏开发': Gamepad2,
@@ -60,6 +61,7 @@ const colorMap: Record<string, string> = {
   '视频播放': '#ef4444',
   '摄影工具': '#f59e0b',
   '三维创作': '#ea7600',
+  '素材资源': '#0d9488',
   '音乐创作': '#d946ef',
   '设计': '#8b5cf6',
   '游戏开发': '#14b8a6',
