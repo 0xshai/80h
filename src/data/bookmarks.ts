@@ -396,6 +396,8 @@ export const bookmarks: Category[] = [
       { name: 'Outlook', url: 'https://outlook.com', desc: '微软邮箱，功能全面' },
       { name: 'Proton Mail', url: 'https://proton.me', desc: '端对端加密，瑞士服务器', opensource: true },
       { name: 'Tuta Mail', url: 'https://tuta.com', desc: '德国团队，连元数据都加密', opensource: true },
+      { name: 'addy.io', url: 'https://addy.io', desc: '开源邮箱别名转发，为每个网站生成独立别名，可自托管，方便溯源信息泄露源头', opensource: true },
+      { name: 'SimpleLogin', url: 'https://simplelogin.io/', desc: '开源邮箱别名转发，已被 Proton 收购，与 Proton 生态深度整合', opensource: true },
     ],
   },
   {
@@ -406,14 +408,6 @@ export const bookmarks: Category[] = [
       { name: 'Guerrilla Mail', url: 'https://www.guerrillamail.com/', desc: '老牌临时邮箱，唯一支持匿名发信，保留1小时' },
       { name: 'Temp-Mail', url: 'https://temp-mail.org/en/', desc: '知名度最高的临时邮箱，免费版保留24小时' },
       { name: 'mail.tm', url: 'https://mail.tm', desc: '界面现代的临时邮箱，提供开发者 API，保留时间比同类更长' },
-    ],
-  },
-  {
-    category: '邮箱别名',
-    icon: '🎭',
-    items: [
-      { name: 'addy.io', url: 'https://addy.io', desc: '开源邮箱别名转发，为每个网站生成独立别名，可自托管，方便溯源信息泄露源头', opensource: true },
-      { name: 'SimpleLogin', url: 'https://simplelogin.io/', desc: '开源邮箱别名转发，已被 Proton 收购，与 Proton 生态深度整合', opensource: true },
     ],
   },
 ];
