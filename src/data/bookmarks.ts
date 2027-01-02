@@ -177,6 +177,8 @@ export const bookmarks: Category[] = [
       { name: 'Lemo-Opuscar', url: 'https://lemomo-ai.github.io/lemo-opuscar/zh/', desc: '面向 AI Coding Agent 的程序化视频制作 Skill，提供 99 种影片视觉风格，可自动完成脚本、画面、配乐、旁白及视频渲染', opensource: false },
       { name: 'Video Shotcraft', url: 'https://github.com/Vincentwei1021/video-shotcraft', desc: '面向 AI Coding Agent 的程序化产品视频制作 Skill，基于 Remotion，提供 124 个镜头配方、150 种动态效果、音乐卡点、音效设计、可视化编辑及剪映工程导出', opensource: true },
       { name: 'Explainer Video', url: 'https://doorlessai.github.io/explainer-video/', desc: '用纯代码复刻 Vox, Kurzgesagt 等风格动画的开源模板库与 Agent Skill, 无 AI 生成费用', opensource: true },
+      { name: 'HyperFrames', url: 'https://github.com/heygen-com/hyperframes', desc: '用 HTML/CSS/JS 编写并渲染 MP4 的开源视频框架, 适合配合 AI Agent 使用', opensource: true },
+      { name: 'Manim', url: 'https://www.manim.community/', desc: '用 Python 制作数学和科普动画的开源引擎 (社区版)', opensource: true },
       { name: 'Hypit', url: 'https://github.com/hypit-ai/hypit', desc: '让AI编程助手复刻并批量生成短视频,模型调用另计费' },
       { name: 'AI 短剧提示词模板库', url: 'https://github.com/someonerow-oss/ai-short-drama-prompts', desc: '短剧分镜结构,镜头语言与角色一致性模板', opensource: true },
       { name: 'Fenjing Storyboard', url: 'https://github.com/jahidashok714-svg/fenjing-storyboard', desc: '剧本转分镜表,导出即梦,可灵等提示词', opensource: true },
